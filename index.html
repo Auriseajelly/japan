@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#dce8ff">
+  <title>Japan — Your Little Travel Guide</title>
+  <link rel="icon" href="imgs/favicon/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="imgs/favicon/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="imgs/favicon/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="imgs/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="imgs/favicon/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Japan home"><img src="imgs/logo.png" alt=""></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" class="nav-link active"><img class="nav-icon" src="imgs/icons/house-svgrepo-com.svg" alt="" aria-hidden="true"><span>HOME</span></a>
+      <a href="#destinations" class="nav-link"><img class="nav-icon" src="imgs/icons/location-pin-svgrepo-com.svg" alt="" aria-hidden="true"><span>DESTINATIONS</span></a>
+      <a href="#planner" class="nav-link"><img class="nav-icon" src="imgs/icons/book-svgrepo-com.svg" alt="" aria-hidden="true"><span>TRIP PLANNER</span></a>
+      <a href="#tips" class="nav-link"><img class="nav-icon" src="imgs/icons/info-svgrepo-com.svg" alt="" aria-hidden="true"><span>TRAVEL TIPS</span></a>
+      <a href="#culture" class="nav-link"><img class="nav-icon" src="imgs/icons/plant-svgrepo-com.svg" alt="" aria-hidden="true"><span>CULTURE/EVENTS</span></a>
+      <a href="#questBoard" class="nav-link"><span class="nav-mark" aria-hidden="true">✦</span><span>QUESTS</span></a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchOpen" aria-label="Open search"><img class="search-icon" src="imgs/icons/search-svgrepo-com.svg" alt="" aria-hidden="true"></button>
+      <a class="avatar-mini" href="#profile" title="Your profile">🌸</a>
+      <button class="login-btn" id="loginOpen">LOGIN</button>
+    </div>
+  </header> 
+
+  <main>
+    <img class="hero-decor decor-left" src="imgs/flowerandhanging.png" alt="" aria-hidden="true">
+    <img class="hero-decor decor-right" src="imgs/flower.png" alt="" aria-hidden="true">
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <img src="imgs/hero-copy.png" alt="Your little guide to Japan. Pack your curiosity and let’s make some memories.">
+        <a class="pink-button" href="#destinations">START EXPLORING <span>→</span></a>
+      </div>
+      <img class="hero-fox" src="imgs/fox.png" alt="" aria-hidden="true">
+      <!-- <div class="hero-caption">A little journey, a lot of memories.</div> -->
+      <div class="quick-links">
+        <a href="#destinations">🗾 DESTINATIONS</a><a href="#planner">📖 TRIP PLANNER</a>
+        <a href="#tips">🎒 TRAVEL TIPS</a><a href="#culture">🍡 CULTURE/EVENTS</a>
+      </div>
+    </section>
+
+    <section class="section destination-section" id="destinations">
+      <div class="section-heading">
+        <span class="kicker">CHOOSE YOUR NEXT</span><h2>DESTINATION</h2>
+        <p>Find a place that feels like your kind of adventure.</p>
+      </div>
+      <div class="destination-layout">
+        <div class="map-panel">
+          <div class="map-art" aria-label="Illustrated map of Japan with selectable destinations">
+            <button class="map-pin pin-hokkaido" data-destination="Hokkaido" aria-label="Select Hokkaido"><img src="imgs/map/hokaido.png" alt=""></button>
+            <button class="map-pin pin-tokyo" data-destination="Tokyo" aria-label="Select Tokyo"><img src="imgs/map/tokyo.png" alt=""></button>
+            <button class="map-pin pin-kyoto" data-destination="Kyoto" aria-label="Select Kyoto"><img src="imgs/map/kyoto.png" alt=""></button>
+            <button class="map-pin pin-osaka" data-destination="Osaka" aria-label="Select Osaka"><img src="imgs/map/osaka.png" alt=""></button>
+            <button class="map-pin pin-nara" data-destination="Nara" aria-label="Select Nara"><img src="imgs/map/nara.png" alt=""></button>
+          </div>
+        </div>
+        <div class="destination-side">
+          <article class="destination-feature" id="destinationFeature">
+            <img id="destinationImage" src="imgs/map/tokyo.png" alt="Tokyo destination illustration">
+            <span class="destination-tag">FEATURED PLACE</span>
+            <h3 id="destinationName">TOKYO</h3>
+            <p id="destinationDescription">Tradition meets modern in Japan’s capital. Discover bright city streets, peaceful gardens and unforgettable food.</p>
+            <div class="destination-facts" id="destinationFacts"><span>🏙️ City life</span><span>🍜 Food</span><span>🚆 Easy transit</span></div>
+          </article>
+          <div class="destination-actions">
+            <button class="blue-button" id="destinationLearn">LEARN MORE</button>
+            <button class="save-link" id="saveDestination">♡ Save destination</button>
+          </div>
+        </div>
+      </div>
+      <div class="destination-grid" id="destinationGrid"></div>
+    </section>
+
+    <section class="section planner-section" id="planner">
+      <div class="paper-panel">
+        <div class="section-heading left-heading">
+          <span class="kicker">PLAN A LITTLE GETAWAY</span><h2>TRIP PLANNER</h2>
+          <p>Keep your travel details together. These demo forms save your plans in this browser.</p>
+        </div>
+        <div class="planner-tabs" role="tablist">
+          <button class="planner-tab active" data-tab="visa">🛂 Visa application</button>
+          <button class="planner-tab" data-tab="flight">✈️ Flight tickets</button>
+          <button class="planner-tab" data-tab="hotel">🏨 Hotel booking</button>
+        </div>
+        <div class="planner-content">
+          <div class="planner-info">
+            <h3 id="plannerInfoTitle">VISA APPLICATIONS</h3>
+            <p id="plannerInfoText">Use this checklist to organise the details you may need before travelling. Visa rules depend on your nationality and can change, so always confirm requirements with the official Japanese embassy or immigration website.</p>
+            <ul id="plannerBullets"><li>Check entry requirements for your passport.</li><li>Prepare the documents requested by the embassy.</li><li>Allow enough time for processing.</li></ul>
+            <div class="notice">✿ This is a personal planning demo — it does not submit visa applications or make real bookings.</div>
+          </div>
+          <form class="booking-card" id="plannerForm">
+            <h3 id="formTitle">Start your application</h3>
+            <div id="formFields"></div>
+            <button class="pink-submit" type="submit" id="plannerSubmit">SAVE MY DETAILS</button>
+            <p class="form-feedback" id="plannerFeedback" aria-live="polite"></p>
+          </form>
+        </div>
+        <div class="saved-plans">
+          <h3>♡ MY SAVED PLANS</h3><div id="savedPlans"><p class="muted">Your saved planning details will appear here.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tips-section" id="tips">
+      <div class="paper-panel">
+        <div class="section-heading left-heading">
+          <span class="kicker">A FEW THINGS TO KNOW</span><h2>TRAVEL TIPS</h2>
+          <p>Small tips to make your Japan trip feel a little smoother.</p>
+        </div>
+        <div class="tip-feature">
+          <div><span class="round-icon">🎒</span><h3>Pocket Guide to Japan</h3>
+            <p>Getting around Japan is smooth once you plan a few essentials: keep an IC card handy for trains and convenience stores, carry some cash for smaller businesses and temple admissions, and pace your days between busy districts and calm shrines.</p>
+            <button class="blue-button" id="tipsExpand">READ MORE</button>
+          </div>
+          <img src="https://images.unsplash.com/photo-1478436127897-769e1b3f0f36?auto=format&fit=crop&w=1000&q=85" alt="Japanese shrine gate">
+        </div>
+        <div class="tips-extra" id="tipsExtra" hidden>
+          <div class="tip-card"><b>🚆 Getting around</b><p>Check train routes before leaving and allow extra time when changing lines. Keep your IC card topped up.</p></div>
+          <div class="tip-card"><b>💴 Money</b><p>Cards are widely accepted, but some smaller shops, rural spots and older attractions may prefer cash.</p></div>
+          <div class="tip-card"><b>🗑️ Rubbish</b><p>Public bins can be limited. Carry a small bag for rubbish until you find a suitable bin.</p></div>
+          <div class="tip-card"><b>⛩️ Respectful visits</b><p>Follow signs at shrines, temples and gardens, and check photography rules before taking pictures.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section culture-section" id="culture">
+      <div class="paper-panel">
+        <div class="section-heading left-heading">
+          <span class="kicker">TRADITIONS, FESTIVALS & LITTLE SURPRISES</span><h2>CULTURE / EVENTS</h2>
+          <p>Explore a few traditions and seasonal celebrations from Japan.</p>
+        </div>
+        <article class="culture-row">
+          <div><span class="kicker">SUMMER FESTIVAL</span><h3>Tanabata Festival</h3>
+            <p>Tanabata, often called the Star Festival, is associated with the story of Orihime and Hikoboshi. People celebrate by decorating bamboo branches with colourful paper strips called <i>tanzaku</i>, on which they write wishes.</p>
+            <button class="text-button read-more" data-topic="tanabata">READ MORE →</button></div>
+          <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=85" alt="Traditional Japanese street">
+        </article>
+        <article class="culture-row reverse">
+          <div><span class="kicker">TRADITIONAL CLOTHING</span><h3>Kimonos</h3>
+            <p>The kimono is a traditional Japanese garment with a T-shaped silhouette, wide sleeves and a wrap-around front secured with an obi sash. Yukata are lighter garments often worn at summer festivals.</p>
+            <button class="text-button read-more" data-topic="kimono">READ MORE →</button></div>
+          <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=900&q=85" alt="Kyoto traditional architecture">
+        </article>
+        <div class="lucky-draw">
+          <div><span class="kicker">A LITTLE GAME</span><h3>LUCKY DRAW</h3>
+            <p>Tap the gachapon machine to receive a random culture tip, festival idea or travel surprise. Collect a stamp each time you play!</p>
+            <button class="blue-button" id="drawButton">DRAW NOW</button></div>
+          <button class="gachapon" id="gachapon" aria-label="Spin the gachapon machine"><img src="imgs/gatcha.png" alt="" aria-hidden="true"></button>
+          <div class="draw-result" id="drawResult" aria-live="polite">Your surprise is waiting…</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section search-section" id="search">
+      <div class="search-box">
+        <span class="kicker">FIND YOUR NEXT FAVOURITE</span><h2>SEARCH JAPAN</h2>
+        <label class="search-field"><span>⌕</span><input id="siteSearch" type="search" placeholder="Try Tokyo, ramen, kimono, trains…"><button id="clearSearch" aria-label="Clear search">×</button></label>
+        <div class="search-results" id="searchResults"><p class="muted">Search destinations, food, culture and travel tips.</p></div>
+      </div>
+    </section>
+
+    <section class="section quest-section" id="questBoard">
+      <div class="quest-board">
+        <div class="quest-heading">
+          <div>
+            <span class="kicker">YOUR LITTLE ADVENTURES</span>
+            <h2>QUEST BOARD</h2>
+            <p>Complete travel-inspired quests, earn EXP, and collect keepsakes along the way.</p>
+          </div>
+          <div class="quest-exp" aria-live="polite">
+            <span aria-hidden="true">✦</span>
+            <strong id="questExp">0</strong>
+            <small>TOTAL EXP</small>
+          </div>
+        </div>
+        <div class="quest-list">
+          <article class="quest-card daily-quest">
+            <div class="quest-type"><span aria-hidden="true">🌸</span> DAILY QUEST</div>
+            <h3>Pin a place to visit</h3>
+            <p>Save a destination to your Japan wishlist.</p>
+            <div class="quest-progress">
+              <span id="dailyQuestProgress">0 / 1</span>
+              <div class="quest-progress-track" role="progressbar" aria-label="Daily quest progress" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><span id="dailyQuestBar"></span></div>
+            </div>
+            <button class="quest-claim" type="button" data-claim-quest="daily">EARN 40 EXP</button>
+          </article>
+          <article class="quest-card weekly-quest">
+            <div class="quest-type"><span aria-hidden="true">🎰</span> WEEKLY QUEST</div>
+            <h3>Try your luck</h3>
+            <p>Play the lucky draw three times this week.</p>
+            <div class="quest-progress">
+              <span id="weeklyQuestProgress">0 / 3</span>
+              <div class="quest-progress-track" role="progressbar" aria-label="Weekly quest progress" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0"><span id="weeklyQuestBar"></span></div>
+            </div>
+            <button class="quest-claim" type="button" data-claim-quest="weekly">EARN 120 EXP</button>
+          </article>
+          <article class="quest-card special-quest">
+            <div class="quest-type"><span aria-hidden="true">📖</span> SPECIAL QUEST</div>
+            <h3>Plan your first getaway</h3>
+            <p>Save a trip plan to your travel notebook.</p>
+            <div class="quest-progress">
+              <span id="specialQuestProgress">0 / 1</span>
+              <div class="quest-progress-track" role="progressbar" aria-label="Special quest progress" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><span id="specialQuestBar"></span></div>
+            </div>
+            <button class="quest-claim" type="button" data-claim-quest="special">EARN 200 EXP</button>
+          </article>
+        </div>
+        <div class="quest-collection">
+          <div>
+            <h3>Collected keepsakes</h3>
+            <p>Little rewards from the quests you complete.</p>
+          </div>
+          <div class="quest-collectibles" id="questCollectibles" aria-live="polite">
+            <span class="quest-empty">Your keepsakes will appear here ✿</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section profile-section" id="profile">
+      <div class="profile-book">
+        <div class="profile-page profile-left">
+          <h2 class="profile-title">PROFILE</h2>
+          <div class="profile-identity">
+            <div class="profile-avatar" id="profileAvatar">🌸</div>
+            <div class="profile-identity-copy">
+              <h3 id="profileName">Travel Dreamer</h3>
+              <p class="profile-location">Japan travel journal</p>
+              <button class="blue-button profile-edit" id="editProfile">EDIT NAME</button>
+              <button class="text-button profile-avatar-launch" id="changeAvatar">CHANGE AVATAR</button>
+            </div>
+          </div>
+          <div class="profile-personal">
+            <h3>Personal Information</h3>
+            <p><span>Full Name</span><strong id="profileFullName">Travel Dreamer</strong></p>
+            <p><span>Email Address</span><strong id="profileEmail">Sign in to personalise your profile</strong></p>
+          </div>
+        </div>
+        <div class="profile-page profile-right">
+          <h3>Travel Activities</h3>
+          <div class="profile-activity">
+            <span>Saved Destinations</span><span class="profile-arrow" aria-hidden="true">›</span>
+            <strong id="savedDestinationNames">None yet</strong>
+          </div>
+          <div class="profile-activity">
+            <span>Trip Plans</span><span class="profile-arrow" aria-hidden="true">›</span>
+            <a href="#planner">View saved plans</a>
+          </div>
+          <div class="profile-activity">
+            <span>Culture Stamps</span>
+            <strong><span id="stampCount">0</span> collected</strong>
+          </div>
+          <div class="profile-activity">
+            <span>Total EXP</span>
+            <strong><span id="profileExpCount">0</span> EXP</strong>
+          </div>
+          <a class="profile-stamp-button" href="#stampShelf">VIEW STAMP COLLECTION</a>
+          <div class="profile-settings">
+            <h3>Account Settings</h3>
+            <p>Your profile and saved details stay in this browser.</p>
+            <button class="text-button" id="returnTop">BACK TO TOP ↑</button>
+            <button class="sign-out-button" id="signOut" type="button">SIGN OUT</button>
+          </div>
+          <div class="profile-stamp-collection">
+            <h4>My stamp collection</h4>
+            <div class="stamp-shelf" id="stampShelf"><span class="empty-stamp">Your stamps will appear here ✿</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section profile-section avatar-editor-section" id="avatarEditor" hidden>
+      <div class="profile-book avatar-book">
+        <div class="profile-page avatar-preview-page">
+          <h2 class="profile-title">AVATAR</h2>
+          <div class="avatar-preview" id="avatarPreview" role="img" aria-label="Avatar preview">
+            <span id="avatarPreviewIcon" aria-hidden="true">🌸</span>
+          </div>
+          <div class="avatar-editor-actions">
+            <button class="avatar-return" id="returnProfile" type="button">RETURN</button>
+            <button class="blue-button avatar-use" id="useAvatar" type="button">USE AS PROFILE</button>
+          </div>
+        </div>
+        <div class="profile-page avatar-options-page">
+          <h3>Choose your avatar</h3>
+          <p>Pick a character, then choose a background colour.</p>
+          <div class="avatar-choice-grid" id="avatarChoices" role="group" aria-label="Choose an avatar">
+            <button class="avatar-choice" type="button" data-avatar="🦊" aria-label="Fox avatar" aria-pressed="false">🦊</button>
+            <button class="avatar-choice" type="button" data-avatar="🐱" aria-label="Cat avatar" aria-pressed="false">🐱</button>
+            <button class="avatar-choice" type="button" data-avatar="🐰" aria-label="Rabbit avatar" aria-pressed="false">🐰</button>
+            <button class="avatar-choice" type="button" data-avatar="🐼" aria-label="Panda avatar" aria-pressed="false">🐼</button>
+            <button class="avatar-choice" type="button" data-avatar="🐸" aria-label="Frog avatar" aria-pressed="false">🐸</button>
+            <button class="avatar-choice" type="button" data-avatar="🐻" aria-label="Bear avatar" aria-pressed="false">🐻</button>
+            <button class="avatar-choice" type="button" data-avatar="👩‍🎨" aria-label="Artist avatar" aria-pressed="false">👩‍🎨</button>
+            <button class="avatar-choice" type="button" data-avatar="👨‍🚀" aria-label="Astronaut avatar" aria-pressed="false">👨‍🚀</button>
+            <button class="avatar-choice" type="button" data-avatar="🧑‍🍳" aria-label="Chef avatar" aria-pressed="false">🧑‍🍳</button>
+            <button class="avatar-choice" type="button" data-avatar="👩‍🦱" aria-label="Curly-haired avatar" aria-pressed="false">👩‍🦱</button>
+            <button class="avatar-choice" type="button" data-avatar="👨‍🦰" aria-label="Red-haired avatar" aria-pressed="false">👨‍🦰</button>
+            <button class="avatar-choice" type="button" data-avatar="🌸" aria-label="Flower avatar" aria-pressed="false">🌸</button>
+          </div>
+          <h4 class="avatar-colour-title">Background colour</h4>
+          <div class="avatar-colour-options" id="avatarColours" role="group" aria-label="Choose a background colour">
+            <button class="avatar-colour-choice" type="button" data-avatar-color="#496ac2" aria-label="Blue background" aria-pressed="false"></button>
+            <button class="avatar-colour-choice" type="button" data-avatar-color="#ee91b8" aria-label="Pink background" aria-pressed="false"></button>
+            <button class="avatar-colour-choice" type="button" data-avatar-color="#78a987" aria-label="Green background" aria-pressed="false"></button>
+            <button class="avatar-colour-choice" type="button" data-avatar-color="#d9a85d" aria-label="Gold background" aria-pressed="false"></button>
+            <button class="avatar-colour-choice" type="button" data-avatar-color="#927db9" aria-label="Lavender background" aria-pressed="false"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home" aria-label="Japan home"><img src="imgs/logo.png" alt=""></a><p>Pack your curiosity &amp; let’s make some memories.</p><div><a href="#destinations">Destinations</a><a href="#planner">Trip planner</a><a href="#tips">Travel tips</a><a href="#culture">Culture/events</a></div><small>Student website concept · Demo interactions only</small></footer>
+
+  <div class="modal-backdrop" id="loginModal" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+      <button class="modal-close" data-close="loginModal" aria-label="Close">×</button>
+      <span class="kicker">WELCOME, TRAVELLER</span><h2 id="loginTitle">LOG IN / SIGN UP</h2>
+      <form id="loginForm"><label>Your name<input name="name" placeholder="e.g. Sakura" required></label><label>Email address<input name="email" type="email" placeholder="you@example.com" required></label><label>Password<input name="password" type="password" minlength="4" placeholder="At least 4 characters" required></label><button class="pink-submit">CONTINUE</button></form>
+      <p class="muted small">This is a local demo profile, not a secure account system. Your details stay in this browser.</p>
+      <p id="loginFeedback" class="form-feedback" aria-live="polite"></p>
+    </section>
+  </div>
+
+  <div class="modal-backdrop" id="detailModal" hidden>
+    <section class="modal detail-modal" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+      <button class="modal-close" data-close="detailModal" aria-label="Close">×</button><span class="kicker">JAPAN NOTEBOOK</span><h2 id="detailTitle"></h2><div id="detailBody"></div><button class="blue-button" data-close="detailModal">GOT IT</button>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>

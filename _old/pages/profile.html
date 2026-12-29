@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700;800;900&family=Fredoka:wght@500;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="../css/global.css" />
+        <link rel="stylesheet" href="../css/account.css" />
+        <title>Profile | Japan</title>
+    </head>
+    <body>
+        <div id="site-header"></div>
+        <script src="../js/header.js" defer></script>
+        <main class="account-page">
+            <section class="account-section" aria-label="Profile overview">
+                <div class="container account-container">
+                    <div class="account-book">
+                        <div class="book-content profile-content">
+                            <div class="book-page-content">
+                                <h1>Profile</h1>
+                                <div class="profile-summary">
+                                    <div class="profile-avatar">
+                                        <img src="../imgs/sakura.png" alt="" />
+                                    </div>
+                                    <div>
+                                        <h2>Sakura</h2>
+                                        <p>Kyoto, Japan</p>
+                                        <p>Joined Since 2025</p>
+                                    </div>
+                                </div>
+                                <a class="pill-button primary-button avatar-edit" href="./avatar.html">
+                                    Edit Avatar
+                                </a>
+                                <div class="book-divider"></div>
+                                <h3>Personal Information</h3>
+                                <dl class="profile-details">
+                                    <div><dt>Full Name</dt><dd>Sakura Tanaka</dd></div>
+                                    <div><dt>Email Address</dt><dd>sakura@example.com</dd></div>
+                                    <div><dt>Phone Number</dt><dd>+60 12-345 6789</dd></div>
+                                </dl>
+                                <button class="pill-button primary-button profile-edit" type="button">
+                                    Edit Profile
+                                </button>
+                            </div>
+                            <div class="book-page-content right-page">
+                                <h2>Travel Activities</h2>
+                                <a class="activity-link" href="./destinations.html">
+                                    <span>Saved Destinations</span>
+                                    <strong>Tokyo, Kyoto, Hokkaido</strong>
+                                    <b aria-hidden="true">›</b>
+                                </a>
+                                <a class="activity-link" href="#">
+                                    <span>Bookings</span>
+                                    <strong>View upcoming and past trips</strong>
+                                    <b aria-hidden="true">›</b>
+                                </a>
+                                <a class="pill-button outline-button" href="./stamps.html">
+                                    View Stamp Collection
+                                </a>
+                                <div class="book-divider"></div>
+                                <h2>Account Settings</h2>
+                                <a class="setting-link" href="#">Change Password <span>›</span></a>
+                                <a class="setting-link" href="#">Notifications <span>›</span></a>
+                                <a class="setting-link logout-link" href="./login.html">Log Out <span>›</span></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </body>
+</html>

@@ -1,0 +1,367 @@
+body {
+    background: #d3e0f7 url("../imgs/hero.png") center / cover fixed no-repeat;
+}
+
+.travel-tips-page {
+    min-height: 100vh;
+}
+
+.travel-tips-container {
+    width: min(100%, 1080px);
+    margin: 48px auto 40px;
+    padding: 0 18px;
+}
+
+.travel-tips-paper {
+    border: 8px solid #b88365;
+    background: #f8dfda;
+    box-shadow: 0 12px 30px rgb(68 55 68 / 20%);
+    padding: 42px 58px 52px;
+}
+
+.tips-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 230px;
+    gap: 28px;
+    align-items: start;
+}
+
+.intro-copy h1 {
+    margin: 0 0 8px;
+    color: #4c6dcd;
+    font-size: clamp(32px, 4vw, 48px);
+    font-family: "Fredoka", sans-serif;
+    font-weight: 700;
+    line-height: 1.1;
+    text-transform: uppercase;
+}
+
+.intro-copy p,
+.tip-copy p,
+.extra-tip p {
+    color: #25232a;
+    font-size: 16px;
+    line-height: 1.55;
+}
+
+.intro-copy p {
+    max-width: 700px;
+    margin: 0;
+}
+
+.tips-aside {
+    position: relative;
+    display: grid;
+    min-height: 210px;
+    place-items: start center;
+}
+
+.app-note {
+    position: relative;
+    width: 164px;
+    padding: 18px 14px 14px;
+    background: #fff3da;
+    box-shadow: 2px 6px 12px rgb(65 47 42 / 25%);
+    transform: rotate(-7deg);
+}
+
+.note-pin {
+    position: absolute;
+    top: -9px;
+    left: calc(50% - 7px);
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #ef6685;
+    box-shadow: 1px 2px 2px rgb(65 47 42 / 30%);
+}
+
+.app-note h2 {
+    margin: 0 0 10px;
+    color: #4a4652;
+    font-size: 13px;
+    text-align: center;
+}
+
+.app-note ul {
+    display: grid;
+    gap: 7px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.app-note li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #4a4652;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.app-icon {
+    display: grid;
+    width: 22px;
+    height: 22px;
+    place-items: center;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 900;
+}
+
+.map-icon {
+    background: #4c83c6;
+}
+
+.train-icon {
+    background: #eb6875;
+}
+
+.translate-icon {
+    background: #55a47c;
+}
+
+.reading-stamp {
+    position: absolute;
+    right: -2px;
+    bottom: 0;
+    display: grid;
+    width: 132px;
+    height: 132px;
+    place-items: center;
+    border: 2px dashed #4c6dcd;
+    border-radius: 50%;
+    color: #4168c8;
+    font-size: 12px;
+    font-weight: 900;
+    text-align: center;
+    text-transform: uppercase;
+    transform: rotate(12deg);
+}
+
+.stamp-mark {
+    display: grid;
+    width: 48px;
+    height: 48px;
+    place-items: center;
+    border: 2px solid #4c6dcd;
+    font-size: 24px;
+}
+
+.paper-divider {
+    width: 72%;
+    height: 3px;
+    margin: 8px 0 24px;
+    background: #1762a8;
+}
+
+.tip-article {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(260px, 0.9fr);
+    gap: 34px;
+    align-items: center;
+}
+
+.tip-copy h2,
+.extra-tip h2 {
+    margin: 0 0 24px;
+    color: #07599f;
+    font-size: clamp(24px, 2.8vw, 32px);
+    font-family: "Fredoka", sans-serif;
+    font-weight: 700;
+}
+
+.tip-copy h3 {
+    margin: 26px 0 8px;
+    color: #07599f;
+    font-size: 19px;
+}
+
+.tip-copy p {
+    margin: 0 0 22px;
+}
+
+.tip-copy a {
+    color: #315eb8;
+    font-weight: 700;
+}
+
+.visa-illustration {
+    position: relative;
+    min-height: 265px;
+    margin: 0;
+    overflow: hidden;
+    padding: 24px;
+    border: 1px solid #ead8d1;
+    border-radius: 18px;
+    background: #fffdf9;
+    box-shadow: 0 8px 18px rgb(65 47 42 / 24%);
+    transform: rotate(1deg);
+}
+
+.visa-heading {
+    width: 70%;
+    margin: 0 0 4px;
+    padding: 10px;
+    background: #d75363;
+    color: white;
+    font-size: 25px;
+    font-weight: 900;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.visa-subheading {
+    margin-bottom: 22px;
+    color: #333;
+    font-size: 15px;
+    font-weight: 700;
+    text-align: right;
+}
+
+.visa-photo {
+    position: absolute;
+    top: 72px;
+    right: 24px;
+    width: 82px;
+    height: 100px;
+    border: 5px solid #fff;
+    background: linear-gradient(145deg, #d3e3ed, #7198aa 55%, #e6c6a9 56%);
+    box-shadow: 0 2px 6px rgb(0 0 0 / 18%);
+}
+
+.form-line {
+    width: 65%;
+    height: 1px;
+    margin: 22px 0;
+    background: #8c9398;
+}
+
+.long-line {
+    width: 100%;
+}
+
+.short-line {
+    width: 43%;
+}
+
+.visa-stamp {
+    position: absolute;
+    right: 22px;
+    bottom: 18px;
+    padding: 7px 10px;
+    border: 2px solid #d75363;
+    color: #d75363;
+    font-size: 12px;
+    font-weight: 900;
+    transform: rotate(-12deg);
+}
+
+.extra-tip {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-top: 20px;
+    padding-top: 26px;
+    border-top: 1px solid rgb(75 60 68 / 25%);
+}
+
+.extra-tip h2 {
+    margin-bottom: 10px;
+}
+
+.extra-tip p {
+    max-width: 650px;
+    margin: 0;
+}
+
+.tip-tag {
+    flex: 0 0 auto;
+    padding: 14px 18px;
+    border: 2px dashed #4c6dcd;
+    color: #4168c8;
+    font-size: 14px;
+    font-weight: 900;
+    line-height: 1.4;
+    text-align: center;
+    text-transform: uppercase;
+    transform: rotate(4deg);
+}
+
+@media (max-width: 760px) {
+    .travel-tips-container {
+        margin-top: 28px;
+        padding: 0 14px;
+    }
+
+    .travel-tips-paper {
+        border-width: 6px;
+        padding: 28px 24px 34px;
+    }
+
+    .tips-intro {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .tips-aside {
+        min-height: 190px;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        justify-items: center;
+    }
+
+    .reading-stamp {
+        position: relative;
+        right: auto;
+        bottom: auto;
+    }
+
+    .paper-divider {
+        width: 100%;
+        margin-top: 18px;
+    }
+
+    .tip-article {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .visa-illustration {
+        min-height: 230px;
+    }
+
+    .extra-tip {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 460px) {
+    .travel-tips-paper {
+        padding: 24px 17px 30px;
+    }
+
+    .tips-aside {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .reading-stamp {
+        width: 112px;
+        height: 112px;
+    }
+
+    .intro-copy p,
+    .tip-copy p,
+    .extra-tip p {
+        font-size: 14px;
+    }
+
+    .visa-illustration {
+        padding: 18px;
+    }
+}

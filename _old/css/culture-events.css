@@ -1,0 +1,378 @@
+body {
+    background: #d3e0f7 url("../imgs/hero.png") center / cover fixed no-repeat;
+}
+
+.culture-page {
+    min-height: 100vh;
+}
+
+.culture-container {
+    width: min(100%, 1120px);
+    margin: 30px auto 42px;
+    padding: 0 18px;
+}
+
+.culture-paper {
+    padding: 34px 52px 44px;
+    border: 8px solid #b88365;
+    background: #f8dfda;
+    box-shadow: 0 12px 30px rgb(68 55 68 / 20%);
+}
+
+.culture-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 190px;
+    gap: 30px;
+    align-items: start;
+}
+
+.culture-intro h1,
+.detail-paper h1 {
+    margin: 0 0 6px;
+    color: #4c6dcd;
+    font-family: "Fredoka", sans-serif;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 700;
+    line-height: 1.12;
+}
+
+.culture-intro p,
+.teaser-copy p,
+.detail-lead,
+.detail-copy p {
+    color: #25232a;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.culture-intro p {
+    max-width: 700px;
+    margin: 0;
+}
+
+.culture-stamp {
+    display: grid;
+    min-height: 170px;
+    place-items: center;
+    color: #4168c8;
+    font-size: 13px;
+    font-weight: 900;
+    text-align: center;
+    text-transform: uppercase;
+    transform: rotate(12deg);
+}
+
+.stamp-outline {
+    width: 92px;
+    height: 92px;
+    margin-top: -28px;
+    border: 2px dashed #4168c8;
+}
+
+.culture-divider {
+    width: 74%;
+    height: 3px;
+    margin: 10px 0 26px;
+    background: #1762a8;
+}
+
+.culture-teaser {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(240px, 0.7fr);
+    gap: 34px;
+    align-items: center;
+    padding: 8px 0 26px;
+}
+
+.culture-teaser + .culture-teaser {
+    padding-top: 26px;
+    border-top: 1px solid rgb(75 60 68 / 25%);
+}
+
+.teaser-copy h2 {
+    margin: 0 0 18px;
+    font-family: "Fredoka", sans-serif;
+    font-size: clamp(24px, 2.8vw, 32px);
+    font-weight: 700;
+}
+
+.teaser-copy h2 a {
+    color: #07599f;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.teaser-copy p {
+    margin: 0 0 18px;
+}
+
+.read-more,
+.back-link {
+    color: #315eb8;
+    font-weight: 800;
+}
+
+.read-more {
+    display: inline-block;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+
+.tanabata-art,
+.kimono-art {
+    position: relative;
+    min-height: 250px;
+    margin: 0;
+    overflow: hidden;
+    border-radius: 18px;
+    box-shadow: 0 8px 18px rgb(65 47 42 / 20%);
+}
+
+.tanabata-art {
+    background:
+        radial-gradient(ellipse at 18% 18%, #d2e896 0 8%, transparent 9%),
+        radial-gradient(ellipse at 80% 15%, #cbe589 0 9%, transparent 10%),
+        linear-gradient(135deg, #7a9e49, #b8d17d 45%, #517738);
+}
+
+.bamboo-stem {
+    position: absolute;
+    top: -12%;
+    left: 52%;
+    width: 13px;
+    height: 130%;
+    border-right: 2px solid #4d7335;
+    border-left: 2px solid #4d7335;
+    background: linear-gradient(90deg, #6c963e, #a9c45e 45%, #668b3d);
+    transform: rotate(13deg);
+}
+
+.bamboo-stem::before,
+.bamboo-stem::after {
+    position: absolute;
+    left: -48px;
+    width: 90px;
+    height: 13px;
+    border-top: 3px solid #507538;
+    border-radius: 50%;
+    content: "";
+}
+
+.bamboo-stem::before {
+    top: 28%;
+    transform: rotate(-28deg);
+}
+
+.bamboo-stem::after {
+    top: 55%;
+    transform: rotate(24deg);
+}
+
+.wish-paper {
+    position: absolute;
+    top: 18%;
+    display: grid;
+    width: 48px;
+    height: 112px;
+    place-items: start center;
+    padding-top: 10px;
+    box-shadow: 2px 6px 9px rgb(51 45 27 / 22%);
+    color: #674d63;
+    font-size: 17px;
+    font-weight: 700;
+    writing-mode: vertical-rl;
+}
+
+.wish-paper-pink {
+    left: 18%;
+    background: #f2a4d8;
+    transform: rotate(8deg);
+}
+
+.wish-paper-gold {
+    left: 45%;
+    top: 11%;
+    background: #ffe294;
+    transform: rotate(-5deg);
+}
+
+.wish-paper-blue {
+    right: 15%;
+    top: 30%;
+    background: #9dc5f2;
+    transform: rotate(11deg);
+}
+
+.art-star {
+    position: absolute;
+    color: #ffe15a;
+    font-size: 22px;
+}
+
+.star-one {
+    top: 14%;
+    left: 38%;
+}
+
+.star-two {
+    right: 24%;
+    bottom: 17%;
+    font-size: 16px;
+}
+
+.kimono-art {
+    min-height: 280px;
+    background: linear-gradient(145deg, #d6e8d1, #a3c388);
+}
+
+.kimono-sleeve,
+.kimono-body {
+    position: absolute;
+    top: 14%;
+    height: 76%;
+    background-color: #e887a6;
+    background-image:
+        radial-gradient(circle at 20px 20px, #f8d68a 0 4px, transparent 5px),
+        radial-gradient(circle at 45px 48px, #f7e1b5 0 5px, transparent 6px),
+        radial-gradient(circle at 13px 70px, #f6d5bd 0 4px, transparent 5px);
+    background-size: 62px 82px;
+}
+
+.kimono-sleeve {
+    z-index: 1;
+    width: 40%;
+    height: 57%;
+}
+
+.sleeve-left {
+    top: 18%;
+    left: 10%;
+    clip-path: polygon(0 0, 100% 14%, 72% 100%, 7% 76%);
+    transform: rotate(12deg);
+}
+
+.sleeve-right {
+    top: 18%;
+    right: 10%;
+    clip-path: polygon(0 14%, 100% 0, 93% 76%, 28% 100%);
+    transform: rotate(-12deg);
+}
+
+.kimono-body {
+    z-index: 2;
+    top: 18%;
+    left: 34%;
+    width: 32%;
+    height: 74%;
+    clip-path: polygon(20% 0, 80% 0, 100% 100%, 0 100%);
+}
+
+.kimono-collar {
+    position: absolute;
+    z-index: 3;
+    top: 16%;
+    left: 45%;
+    width: 11%;
+    height: 42%;
+    border-right: 7px solid #fff0d6;
+    border-left: 7px solid #fff0d6;
+    transform: rotate(12deg);
+}
+
+.kimono-obi {
+    position: absolute;
+    z-index: 4;
+    top: 49%;
+    left: 32%;
+    width: 36%;
+    height: 17%;
+    border: 5px solid #f4cf77;
+    background: #485eaa;
+}
+
+.detail-paper {
+    min-height: 500px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 16px;
+}
+
+.detail-paper h1 {
+    margin-bottom: 8px;
+}
+
+.detail-lead {
+    max-width: 720px;
+    margin: 0;
+}
+
+.detail-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 0.85fr);
+    gap: 38px;
+    align-items: center;
+}
+
+.detail-copy h2 {
+    margin: 10px 0 8px;
+    color: #07599f;
+    font-family: "Fredoka", sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.detail-copy p {
+    margin: 0 0 20px;
+}
+
+.detail-art {
+    min-height: 320px;
+}
+
+@media (max-width: 760px) {
+    .culture-container {
+        margin-top: 24px;
+        padding: 0 14px;
+    }
+
+    .culture-paper {
+        padding: 26px 24px 32px;
+        border-width: 6px;
+    }
+
+    .culture-intro,
+    .culture-teaser,
+    .detail-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .culture-stamp {
+        min-height: 120px;
+    }
+
+    .culture-divider {
+        width: 100%;
+    }
+
+    .tanabata-art,
+    .kimono-art,
+    .detail-art {
+        min-height: 220px;
+    }
+}
+
+@media (max-width: 460px) {
+    .culture-paper {
+        padding: 22px 16px 28px;
+    }
+
+    .culture-intro p,
+    .teaser-copy p,
+    .detail-lead,
+    .detail-copy p {
+        font-size: 14px;
+    }
+}
